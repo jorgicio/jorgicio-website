@@ -14,3 +14,4 @@ minimumReleaseAgeExclude:
   - '@unhead/bundler@3.5.0'
   - '@unhead/vue@3.5.0'
   - unhead@3.5.0
+  - eslint@10.16.0

@@ -1,23 +1,24 @@
-// ESLint flat config for jorgicio-website (Nuxt 4, Vue 3, TypeScript 7, TailwindCSS 4)
-//
-// Dependencies already installed:
-//   - eslint@10
-//   - @nuxt/eslint@1.17
-//   - eslint-plugin-tailwindcss@4
-//
-// This config extends ESLint core + Vue 3 recommended + Tailwind CSS v4 best practices.
-// Adjust custom rules below as needed.
-
+import { createRequire } from 'node:module';
 import { defineConfig } from 'eslint/config';
 import pluginTailwindcss from 'eslint-plugin-tailwindcss';
+
+const require = createRequire(import.meta.url);
+
+let tsEslint = null;
+try {
+  // eslint-disable-next-line @typescript-eslint/no-var-requires
+  tsEslint = require('typescript-eslint');
+} catch (err) {
+  console.warn('[eslint.config] typescript-eslint not loaded:', err?.message ?? err);
+}
 
 const tailwindRecommended = Array.isArray(pluginTailwindcss.configs.recommended)
   ? pluginTailwindcss.configs.recommended
   : [pluginTailwindcss.configs.recommended];
 
-export default defineConfig([
+const configs = [
   {
-    files: ['**/*.js', '**/*.ts', '**/*.vue'],
+    files: ['**/*.js', '**/*.vue'],
     languageOptions: {
       ecmaVersion: 2022,
       sourceType: 'module',
@@ -25,10 +26,10 @@ export default defineConfig([
     plugins: {
       'eslint-plugin-tailwindcss': pluginTailwindcss,
     },
-    rules: {
-      // Allow console.log in development builds; warn in production
-      // 'no-console': process.env.NODE_ENV === 'production' ? 'error' : 'off',
-    },
+    rules: {},
   },
+  ...(tsEslint ? [tsEslint.configs.recommended] : []),
   ...tailwindRecommended,
-]);
+];
+
+export default defineConfig(configs);

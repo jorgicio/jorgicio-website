@@ -16,9 +16,9 @@
           <p class="post-title">
             <router-link :to="{ name: 'blog-articles-id', params: { id: article.documentId } }">{{ article.title }}</router-link>
           </p>
-          <p id="excerpt">
+          <p class="excerpt">
             {{ (article.content || '').substring(0,150) }}...
-            <router-link :to="{ name: 'blog-articles-id', params: { id: article.documentId } }">Leer más</router-link>
+            <router-link class="read-more" :to="{ name: 'blog-articles-id', params: { id: article.documentId } }">Leer más</router-link>
           </p>
         </div>
       </div>

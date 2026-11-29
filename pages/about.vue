@@ -1,7 +1,14 @@
 <template>
   <div>
+    <section class="photo">
+      Acá va una foto
+    </section>
     <section id="about">
-      Hello
+      Titulado de Ingeniería en ejecución en informática
+      de la Universidad Técnica Federico Santa María.
+      Ingeniero de software orientado al desarrollo web,
+      DevOps y arquitectura en la nube.
+      Actualmente viviendo en Quilpué.
     </section>
   </div>
 </template>

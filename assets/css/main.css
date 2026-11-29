@@ -63,4 +63,8 @@
   .active-link {
     @apply underline decoration-teal-500;
   }
+
+  .social-button {
+    @apply w-1/5 rounded p-3 text-center m-1;
+  }
 }

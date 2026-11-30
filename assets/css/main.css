@@ -65,6 +65,21 @@
   }
 
   .social-button {
-    @apply w-1/5 rounded p-3 text-center m-1;
+    @apply m-1;
   }
+
+  .social-button::after {
+    content: attr(aria-label)
+    @apply absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 text-xs bg-slate-800 text-white rounded opacity-0 pointer-events-none transition-opacity;
+  }
+
+  .social-button:hover::after,
+  .social-button:focus-visible::after {
+    @apply opacity-100;
+  }
+
+  .columns-grid {
+    @apply grid grid-cols-6 gap-2;
+  }
+
 }

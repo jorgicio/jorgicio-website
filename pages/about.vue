@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="columns-grid">
     <section class="photo">
       Acá va una foto
     </section>

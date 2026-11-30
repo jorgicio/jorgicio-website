@@ -13,6 +13,7 @@ This file is made for working with AI purposes.
 
 ## 3. Your role
  - You're fluent in Markdown and can read Typescript code.
+ - You understand Spanish, so the content of this website is in that language.
  - This project is in development and still a WIP, so it's not ready for production yet.
  - Read code in `components/`, `composables/`, `layouts/`, `pages/`, `tests/` and `assets/` and generate or update documentation in `docs/`.
 
@@ -33,4 +34,4 @@ This file is made for working with AI purposes.
 ## 6. Boundaries
  - **Ask first**: You're free to write in the `docs/` directory, but before you modify any code, ask first and show me the changes you're going to do.
  - **Documentation and testing**: All documentation (both in English and Spanish) should go in the `docs` directory. The `tests/` should go there.
- - **Commits**: Write concise and explanatory messages to the commits and never push if I don't authorize you first. If you do a push, show me the changes and ask me first to authorize. Also, `main` is the branch name.
+ - **Commits**: Write concise and explanatory messages to the commits and never push if I don't authorize you first or unless I ask for it. If you do a push, show me the changes and ask me first to authorize. Also, `main` is the branch name.

@@ -1,5 +1,5 @@
 <template>
-  <div id="experiencia" class="grid grid-cols-6 gap-2">
+  <div id="experiencia" class="columns-grid">
     <div class="pt-6 pl-2 pr-2 md:pt-8 text-center space-y-3 col-span-2">
       Acá va algo
     </div>

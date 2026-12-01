@@ -5,7 +5,7 @@
         <NuxtImg src="/img/psyduckcomputer.png" class="w-60 h-60 rounded-full border-double border-8 border-slate-400" alt="duck" />
       </div>
       <div id="introduction" class="col-span-4">
-        <h1 class="font-bold text-6xl">Jorge Pizarro-Callejas</h1>
+        <h1 class="title">Jorge Pizarro-Callejas</h1>
         <h2 class="font-bold text-3xl text-center">a.k.a. Jorgicio</h2>
         <div class="description">
           Un informático que busca conquistar tu corazón

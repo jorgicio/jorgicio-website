@@ -1,9 +1,10 @@
 <template>
   <div class="columns-grid">
-    <section class="photo">
+    <section class="photo left-column">
       Acá va una foto
     </section>
-    <section id="about">
+    <section id="about" class="right-column">
+      <h1 class="title">Sobre mí</h1>
       Titulado de Ingeniería en ejecución en informática
       de la Universidad Técnica Federico Santa María.
       Ingeniero de software orientado al desarrollo web,

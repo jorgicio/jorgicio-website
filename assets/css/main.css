@@ -82,4 +82,15 @@
     @apply grid grid-cols-6 gap-2;
   }
 
+  .left-column {
+    @apply pt-6 pl-2 pr-2 md:pt-8 text-center space-y-3 col-span-2;
+  }
+
+  .right-column {
+    @apply col-span-4 p-3;
+  }
+
+  .title {
+    @apply font-bold leading-tight text-3xl mt-0 mb-2 text-center;
+  }
 }

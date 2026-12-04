@@ -11,7 +11,7 @@
           Un informático que busca conquistar tu corazón
         </div>
         <div id="socials">
-          <li v-for="social in socials" :key="social.name" class="inline list-none">
+          <li v-for="social in primarySocials" :key="social.name" class="inline list-none">
             <NuxtLink :to="social.url" target="_blank">
               <UButton :icon="social.icon"
               :aria-label="social.name"
@@ -59,22 +59,12 @@
 </script>
 
 <script lang="ts" setup>
+  import { useSocials } from '~/composables/useSocials';
+  const { primarySocials } = useSocials();
+
   definePageMeta({
     layout: "frontend",
     pageTransition: true
   });
-
-const socials = [
-  { name: "Instagram", icon: "i-simple-icons-instagram", url: "https://instagram.com/jorgicio" },
-  { name: "Twitch", icon: "i-simple-icons-twitch", url: "https://twitch.tv/jorgicio" },
-  { name: "Kick", icon: "i-simple-icons-kick", url: "https://kick.com/jorgicio" },
-  { name: "Tiktok", icon: "i-simple-icons-tiktok", url: "https://tiktok.com/@jorgicio" },
-  { name: "Youtube", icon: "i-simple-icons-youtube", url: "https://youtube.com/jorgicio" },
-  { name: "Discord", icon: "i-simple-icons-discord", url: "https://discord.com/invite/ygqwq33RN7" },
-  { name: "Twitter", icon: "i-simple-icons-twitter", url: "https://x.com/jorgicio" },
-  { name: "Substack", icon: "i-simple-icons-substack", url: "https://jorgicio.substack.com" },
-  { name: "Github", icon: "i-simple-icons-github", url: "https://github.com/jorgicio" },
-  { name: "LinkedIn", icon: "i-simple-icons-linkedin", url: "https://www.linkedin.com/in/jorgepizarrocallejas/" }
-];
 
 </script>

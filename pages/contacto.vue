@@ -5,12 +5,15 @@
     <button type="button" class="text-center font-medium px-5 py-2.5 hover:bg-slate-200 rounded-xl border border-indigo-800">jpizarrocallejas [at] gmail [dot] com</button>
     <div id="socials" class="mt-6">
       <h2 class="title">Encuéntrame en</h2>
-      <ul class="flex flex-wrap gap-3 justify-center">
-        <li v-for="social in socials" :key="social.name" class="inline list-none">
+      <ul class="grid grid-cols-4 justify-center">
+        <li v-for="social in socials" :key="social.name" class="list-none">
           <NuxtLink :to="social.url" target="_blank">
             <UButton :icon="social.icon"
             :aria-label="social.name"
-            class="social-button"></UButton>
+            :label="social.name"
+            class="social-button"
+            variant="soft"
+            ></UButton>
           </NuxtLink>
         </li>
       </ul>

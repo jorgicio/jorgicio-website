@@ -19,11 +19,13 @@ This file is made for working with AI purposes.
 
 ## 4. Project structure
   - `components/` - Application components.
+  - `composables/` - Application composables.
   - `assets/` - Assets required. Here lives the CSS stylesheets.
   - `layouts/` - Frontend layouts required by Vue/Nuxt.
   - `pages/` - Application pages.
   - `tests/` - Application tests.
   - `docs/` - All documentation (you write it here)
+  If it's not there some directory previously mentioned, create it. The Spanish documentation should be in an `es` directory inside `docs`.
 
 ## 5. Style and coding conventions
  - **Language**: Write code, variables and commits in English.
@@ -33,6 +35,6 @@ This file is made for working with AI purposes.
  - **Comments**: Don't write any comment that repeat what code does. Write down only the reason why, and only when it's not seen in the code.
 
 ## 6. Boundaries
- - **Ask first**: You're free to write in the `docs/` directory, but before you modify any code, first show me the changes you're going to do and then after that, ask for a commit to authorize it and after that commit, ask for a push to authorize it.
- - **Documentation and testing**: All documentation (both in English and Spanish) should go in the `docs` directory. The `tests/` should go there.
+ - **Ask first**: You're free to write in the `docs/` directory, but before you modify/create any code (I mean everything outside the `docs` directory, except the directories authorized previously in section 4), first show me the changes you're going to do and then after that, ask for a commit to authorize it and after that commit, ask for a push to authorize it.
+ - **Documentation and testing**: All documentation (both in English and Spanish) should go in the `docs` directory.
  - **Commits**: Write concise and explanatory messages to the commits and when you do a push, show me the changes and ask me first to authorize. Also, `main` is the branch name.

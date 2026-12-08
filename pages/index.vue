@@ -11,13 +11,15 @@
           Un informático que busca conquistar tu corazón
         </div>
         <div id="socials">
-          <li v-for="social in primarySocials" :key="social.name" class="inline list-none">
-            <NuxtLink :to="social.url" target="_blank">
-              <UButton :icon="social.icon"
-              :aria-label="social.name"
-              class="social-button"></UButton>
-            </NuxtLink>
-          </li>
+          <ul>
+            <li v-for="social in primarySocials" :key="social.name" class="inline list-none">
+              <NuxtLink :to="social.url" target="_blank">
+                <UButton :icon="social.icon"
+                :aria-label="social.name"
+                class="social-button"></UButton>
+              </NuxtLink>
+            </li>
+          </ul>
         </div>
       </div>
     </section>

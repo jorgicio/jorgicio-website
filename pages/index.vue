@@ -2,7 +2,7 @@
   <div>
     <section class="card">
       <div id="image" class="col-span-2">
-        <NuxtImg src="/img/psyduckcomputer.png" class="w-60 h-60 rounded-full border-double border-8 border-slate-400" alt="duck" />
+        <NuxtImg src="/img/psyduckcomputer.png" class="rounded-avatar" alt="duck" />
       </div>
       <div id="introduction" class="col-span-4">
         <h1 class="title">Jorge Pizarro-Callejas</h1>

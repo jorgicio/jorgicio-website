@@ -1,8 +1,8 @@
 <template>
   <div class="columns-grid">
-    <section class="photo left-column">
-      Acá va una foto
-    </section>
+    <div class="photo left-column">
+      <NuxtImg src="/img/guruguru.png" class="rounded-avatar" alt="guruguru" />
+    </div>
     <section id="about" class="right-column">
       <h1 class="title">Sobre mí</h1>
       Titulado de Ingeniería en ejecución en informática

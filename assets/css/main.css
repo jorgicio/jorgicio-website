@@ -30,7 +30,7 @@
   }
 
   .social-button {
-    @apply px-6 py-5 text-base rounded-md position-relative;
+    @apply px-6 py-5 text-base rounded-md;
   }
 
   .social-button::after {

@@ -56,11 +56,27 @@
   }
 
   .title {
-    @apply font-bold leading-tight text-3xl mt-0 mb-2 text-center;
+    @apply font-bold leading-tight text-7xl mt-0 mb-2 text-center;
   }
 
   .rounded-avatar {
     @apply w-60 h-60 rounded-full border-double border-8 border-slate-400;
+  }
+
+  #description {
+    @apply text-2xl md:text-3xl p-4;
+  }
+
+  :root #description, .light#description{
+    @apply text-gray-700;
+  }
+
+  .dark #description{
+    @apply text-gray-400;
+  }
+
+  .paragraph {
+    @apply text-2xl md:text-3xl;
   }
 
 }

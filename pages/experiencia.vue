@@ -1,7 +1,7 @@
 <template>
   <div id="experiencia" class="columns-grid">
-    <div class="left-column">
-      Acá va algo
+    <div class="photo left-column">
+      <NuxtImg src="/img/psyduckcomputer.png" class="rounded-avatar" alt="duck" />
     </div>
     <div class="right-column">
       <h1 class="title" > Habilidades y experiencia</h1>

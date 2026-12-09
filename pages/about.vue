@@ -5,6 +5,7 @@
     </div>
     <section id="about" class="right-column">
       <h1 class="title">Sobre mí</h1>
+      <article class="paragraph">
       Titulado de Ingeniería en ejecución en informática
       de la Universidad Técnica Federico Santa María.
       Ingeniero de software orientado al desarrollo web,
@@ -15,6 +16,7 @@
       cuando me da la gana (generalmente los fines de semana).
 
       Además, me gustan los gatos.
+      </article>
     </section>
   </div>
 </template>

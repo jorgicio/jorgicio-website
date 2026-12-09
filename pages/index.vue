@@ -6,8 +6,8 @@
       </div>
       <div id="introduction" class="col-span-4">
         <h1 class="title">Jorge Pizarro-Callejas</h1>
-        <h2 class="font-bold text-3xl text-center">a.k.a. Jorgicio</h2>
-        <div class="description">
+        <h2 class="font-bold text-4xl text-center">a.k.a. Jorgicio</h2>
+        <div id="description">
           Ingeniero Informático de corazón, desde Quilpué para el mundo.
         </div>
         <div id="socials">

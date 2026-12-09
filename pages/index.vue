@@ -8,7 +8,7 @@
         <h1 class="title">Jorge Pizarro-Callejas</h1>
         <h2 class="font-bold text-3xl text-center">a.k.a. Jorgicio</h2>
         <div class="description">
-          Un informático que busca conquistar tu corazón
+          Ingeniero Informático de corazón, desde Quilpué para el mundo.
         </div>
         <div id="socials">
           <ul>

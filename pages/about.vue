@@ -10,6 +10,11 @@
       Ingeniero de software orientado al desarrollo web,
       DevOps y arquitectura en la nube.
       Actualmente viviendo en Quilpué.
+
+      En mis ratos libres, hago streams en Twitch y Kick
+      cuando me da la gana (generalmente los fines de semana).
+
+      Además, me gustan los gatos.
     </section>
   </div>
 </template>

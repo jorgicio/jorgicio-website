@@ -5,7 +5,33 @@
     </div>
     <div class="right-column">
       <h1 class="title" > Habilidades y experiencia</h1>
-      <p>Albion Online es un mmorpg no lineal, en el que escribes tu propia historia sin limitarte a seguir un camino prefijado. Explora un amplio mundo abierto con 5 biomas únicos, todo cuánto hagas tendrá su repercusión en el mundo, con la economía orientada al jugador de Albion, los jugadores crean prácticamente todo el equipo a partir de los recursos que consiguen, el equipo que llevas define quién eres, cambia de arma y armadura para pasar de caballero a mago, o juega como una mezcla de ambas clases. Aventúrate en el mundo abierto frente a los habitantes y las criaturas de Albion, inicia expediciones o adéntrate en mazmorras en las que encontrarás enemigos aún más difíciles, enfréntate a otros jugadores en encuentros en el mundo abierto, lucha por los territorios o por ciudades enteras en batallas tácticas, relájate en tu isla privada, donde podrás construir un hogar, cultivar cosechas y criar animales, únete a un gremio, todo es mejor cuando se trabaja en grupo. Adéntrate ya en el mundo de Albion y escribe tu propia historia.</p>
+      <article>
+        He tenido experiencia desde hace más de 10 años
+        en ingeniería de software, empezando por el
+        desarrollo web a nivel de backend para luego pasarme
+        al frontend.
+        Mi stack de trabajo es el siguiente:
+        <ul class="list-disc">
+          <li>JavaScript (Node.js)</li>
+          <li>Java</li>
+          <li>Python</li>
+          <li>Docker</li>
+          <li>Bases de datos (PostgreSQL, MySQL)</li>
+          <li>AWS para la nube.</li>
+          <li>Git</li>
+          <li>CI/CD (Jenkins, Gitlab CI/CD)</li>
+          <li>Frameworks de JS (Vue, Angular, React)</li>
+          <li>Frameworks de CSS (TailwindCSS, Bootstrap, Foundation)</li>
+        </ul>
+        Si quieres ver algo de mi trabajo, te invito a ver
+        mi portafolio o mis repositorios en <NuxtLink to="https://github.com/jorgicio" target="_blank">GitHub</NuxtLink>.
+        <p>También puedes descargar mi CV:</p>
+        <UButton to="/docs/CV_Jorge_Pizarro_Callejas.pdf"
+        icon="i-fa-solid-file-pdf"
+        size="xl"
+        >
+        </UButton>
+      </article>
     </div>
   </div>
 </template>

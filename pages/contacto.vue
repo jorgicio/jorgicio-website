@@ -1,7 +1,7 @@
 <template>
   <div>
     <h1>Contacto</h1>
-    <h4>¿Quieres contactarme? ¡Escríbeme!</h4>
+    <h4>¿Quieres contactarme? ¡Escríbeme y trabajemos juntos!</h4>
     <NuxtLink to="mailto:jpizarrocallejas@gmail.com?subject='Hola, quiero contactarte'" class="inline-block text-center font-medium px-5 py-2.5 hover:bg-slate-200 rounded-xl border border-indigo-800">jpizarrocallejas [at] gmail [dot] com</NuxtLink>
     <div id="socials" class="mt-4">
       <h2 class="title">Encuéntrame en</h2>

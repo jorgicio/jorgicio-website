@@ -67,14 +67,6 @@
     @apply text-2xl md:text-3xl p-4;
   }
 
-  :root #description, .light#description{
-    @apply text-gray-700;
-  }
-
-  .dark #description{
-    @apply text-gray-400;
-  }
-
   .paragraph {
     @apply text-2xl md:text-3xl;
   }

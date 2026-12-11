@@ -118,3 +118,6 @@ yarn.lock
 pnpm-lock.yaml
 package-lock.json
 .editorconfig
+
+#Node Version Manager
+.nvmrc

@@ -2,7 +2,7 @@ This file is made for working with AI purposes.
 
 ## 1. Project description
  - **Goal**: This is my personal website frontend. The backend is served elsewhere using Strapi, which lives in the jorgicio-blog repo.
- - **Tech stack**: Vue 3, Nuxt 4, TypeScript 7, TailwindCSS 4.3, NodeJS 24 LTS, pnpm.
+ - **Tech stack**: Vue 3, Nuxt 4, TypeScript 7, TailwindCSS 4.3, NodeJS 24 LTS, pnpm, Zsh as shell.
  - **Architecture**: Component-driven, Server-Rendered, Static-generated, service/composable data layer.
  
 ## 2. Key commands
@@ -38,3 +38,4 @@ This file is made for working with AI purposes.
  - **Ask first**: You're free to write in the `docs/` directory, but before you modify/create any code (I mean everything outside the `docs` directory, except the directories authorized previously in section 4), first show me the changes you're going to do and then after that, ask for a commit to authorize it and after that commit, ask for a push to authorize it.
  - **Documentation and testing**: All documentation (both in English and Spanish) should go in the `docs` directory.
  - **Commits**: Write concise and explanatory messages to the commits and when you do a push, show me the changes and ask me first to authorize. Also, `main` is the branch name.
+ - **Commands**: Please show me every command you use when doing a task (commits, push, creation of files, etc.).

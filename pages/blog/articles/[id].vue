@@ -11,20 +11,20 @@
       </div>
       <div id="articles-container" class="col-wrapper">
         <div id="articles">
-          <div 
+          <div
             v-if="article.image"
             id="banner"
             :data-src="api_url + article.image.url"
-          >   
+          >
           </div>
           <h1 class="post-title">{{ article.title }}</h1>
           <div>
             <div v-if="article.content" id="editor">
               {{ article.content }}
             </div>
-            <p v-if="article.publishedAt">
-              {{ article.publishedAt }}
-            </p>
+            <p><time v-if="article.publishedAt" :datetime="article.publishedAt">
+              Posteado en {{ formatDate(article.publishedAt) }}
+            </time> por {{ article.author }} </p>
           </div>
         </div>
       </div>
@@ -32,8 +32,9 @@
   </NuxtLayout>
 </template>
 
-<script setup>
+<script setup lang="ts">
   import { useStrapi } from "~~/composables/useStrapi";
+  import { formatDate } from "~~/composables/formatDate";
 
   const { getArticle } = useStrapi();
 

@@ -10,11 +10,17 @@
           />
         </div>
         <div>
-          <p id="category" v-if="article.category">
+          <p class="category" v-if="article.category">
             {{ article.category.name }}
           </p>
           <p class="post-title">
             <router-link :to="{ name: 'blog-articles-id', params: { id: article.documentId } }">{{ article.title }}</router-link>
+          </p>
+          <p class="author">
+            {{ article.author }}
+            <time v-if="article.publishedAt" :datetime="article.publishedAt" >
+              {{ formatDate(article.publishedAt) }}
+            </time>
           </p>
           <p class="excerpt">
             {{ (article.content || '').substring(0,150) }}...
@@ -26,9 +32,10 @@
   </div>
 </template>
 
-<script setup>
+<script setup lang="ts">
 import { useRuntimeConfig } from '#imports';
 import { computed } from 'vue';
+import { formatDate } from '~~/composables/formatDate';
 
 const props = defineProps({
   articles: {

@@ -18,9 +18,29 @@ export function useStrapi() {
           : {}),
       }),
 
-    // Single article by documentId.
-    getArticle: (documentId: string) =>
-      api(`/articles/${documentId}`, { populate: 'image,category' }),
+    // Single article by slug (preferred) or incremental numeric id (fallback for posts without a slug).
+    // Always returns { data: <article | null> }.
+    getArticle: async (id: string) => {
+      const bySlug: any = await api('/articles', {
+        populate: 'image,category',
+        'filters[slug][$eq]': id,
+      });
+      if (bySlug?.data?.length) {
+        return { data: bySlug.data[0] };
+      }
+      if (/^\d+$/.test(id)) {
+        // Strapi v5's REST API cannot filter by the numeric id, so match it against the list.
+        const list: any = await api('/articles', {
+          populate: 'image,category',
+          'pagination[pageSize]': 100,
+        });
+        const found = list?.data?.find((article: any) => article.id === Number(id));
+        if (found) {
+          return { data: found };
+        }
+      }
+      return { data: null };
+    },
 
     // All categories.
     getCategories: () => api('/categories', { populate: 'articles' }),

@@ -44,8 +44,11 @@
   const { getArticle } = useStrapi();
 
   const route = useRoute();
-  const id = route.params.id; // documentId in Strapi v5
+  const id = route.params.id; // slug if set in Strapi, otherwise incremental id
 
-  const { data: article } = await getArticle(id);
+  const { data: article } = await getArticle(String(id));
+  if (!article) {
+    throw createError({ statusCode: 404, statusMessage: 'Artículo no encontrado', fatal: true });
+  }
   const api_url = useRuntimeConfig().public.strapiBaseUri;
 </script>

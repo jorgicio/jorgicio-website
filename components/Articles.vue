@@ -14,7 +14,7 @@
             {{ article.category.name }}
           </p>
           <p class="post-title">
-            <router-link :to="{ name: 'blog-articles-id', params: { id: article.documentId } }">{{ article.title }}</router-link>
+            <router-link :to="{ name: 'blog-articles-id', params: { id: article.slug || article.id } }">{{ article.title }}</router-link>
           </p>
           <p class="post-meta" v-if="article.publishedAt || article.author">
             <span v-if="article.author">Por {{ article.author }}</span>
@@ -25,7 +25,7 @@
           </p>
           <p class="excerpt">
             {{ (article.content || '').substring(0,150) }}...
-            <router-link class="read-more" :to="{ name: 'blog-articles-id', params: { id: article.documentId } }">Leer más</router-link>
+            <router-link class="read-more" :to="{ name: 'blog-articles-id', params: { id: article.slug || article.id } }">Leer más</router-link>
           </p>
         </div>
       </div>

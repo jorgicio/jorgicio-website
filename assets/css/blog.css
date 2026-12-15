@@ -20,4 +20,17 @@
   #cats-title {
     @apply font-bold text-2xl md:text-4xl;
   }
+
+  .post-meta {
+    @apply text-sm;
+  }
+
+  ::root .post-meta, .light .post-meta {
+    @apply text-gray-500;
+  }
+
+  .dark .post-meta {
+    @apply text-gray-300;
+  }
+
 }

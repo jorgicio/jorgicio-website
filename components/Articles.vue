@@ -16,9 +16,10 @@
           <p class="post-title">
             <router-link :to="{ name: 'blog-articles-id', params: { id: article.documentId } }">{{ article.title }}</router-link>
           </p>
-          <p class="author">
-            {{ article.author }}
-            <time v-if="article.publishedAt" :datetime="article.publishedAt" >
+          <p class="post-meta" v-if="article.publishedAt || article.author">
+            <span v-if="article.author">Por {{ article.author }}</span>
+            <span v-if="article.author && article.publishedAt"> · </span>
+            <time v-if="article.publishedAt" :datetime="article.publishedAt">
               {{ formatDate(article.publishedAt) }}
             </time>
           </p>

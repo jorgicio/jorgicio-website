@@ -22,9 +22,14 @@
             <div v-if="article.content" id="editor">
               {{ article.content }}
             </div>
-            <p><time v-if="article.publishedAt" :datetime="article.publishedAt">
-              Posteado en {{ formatDate(article.publishedAt) }}
-            </time> por {{ article.author }} </p>
+            <p class="post-meta" v-if="article.publishedAt || article.author">
+              <span v-if="article.author">Por {{ article.author }}</span>
+              <span v-if="article.author && article.publishedAt"> · </span>
+              <time v-if="article.publishedAt" :datetime="article.publishedAt">
+                {{ formatDate(article.publishedAt) }}
+              </time>
+              <span v-if="article.category"> en {{ article.category.name }}</span>
+            </p>
           </div>
         </div>
       </div>

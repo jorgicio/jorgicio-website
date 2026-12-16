@@ -18,7 +18,8 @@ export function useStrapi() {
           : {}),
       }),
 
-    // Single article by slug (preferred) or incremental numeric id (fallback for posts without a slug).
+    // Single article by slug (preferred), then the autoincremental articleId,
+    // then the internal numeric id as a last resort (posts missing articleId).
     // Always returns { data: <article | null> }.
     getArticle: async (id: string) => {
       const bySlug: any = await api('/articles', {
@@ -29,6 +30,13 @@ export function useStrapi() {
         return { data: bySlug.data[0] };
       }
       if (/^\d+$/.test(id)) {
+        const byArticleId: any = await api('/articles', {
+          populate: 'image,category',
+          'filters[articleId][$eq]': Number(id),
+        });
+        if (byArticleId?.data?.length) {
+          return { data: byArticleId.data[0] };
+        }
         // Strapi v5's REST API cannot filter by the numeric id, so match it against the list.
         const list: any = await api('/articles', {
           populate: 'image,category',

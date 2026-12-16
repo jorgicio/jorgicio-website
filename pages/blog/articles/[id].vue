@@ -44,7 +44,7 @@
   const { getArticle } = useStrapi();
 
   const route = useRoute();
-  const id = route.params.id; // slug if set in Strapi, otherwise incremental id
+  const id = route.params.id; // slug if set in Strapi, otherwise articleId
 
   const { data: article } = await getArticle(String(id));
   if (!article) {
